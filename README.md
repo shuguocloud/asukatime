@@ -3,7 +3,7 @@
 ## English
 ### Time Utils:  
 generate Time Range of day/week/month
-> go get -u github.com/Knowckx/asukatime
+> go get -u github.com/shuguocloud/asukatime
 
 - NewTime() return time.Time with string input
 ```
@@ -66,7 +66,7 @@ fmt.Println(tr) // [2021-07-19 00:00:00, 2021-07-25 23:59:59.999]
 
 输入一个时间点，求该时间点所在的一天，一周，一月的起止时间范围，
 
-> go get -u github.com/Knowckx/asukatime
+> go get -u github.com/shuguocloud/asukatime
 
 
 
